@@ -55,6 +55,8 @@
   { "at": "2026-12-23T17:00", "kind": "post", "id": "pink-set" },
   { "at": "2026-12-23T18:00", "kind": "story", "id": "crown-set-flatlay" },
   { "at": "2026-12-24T12:00", "kind": "story", "id": "full-kit" },
+  { "at": "2026-12-24T18:00", "kind": "story", "id": "christmas-eve-2026" },
+  { "at": "2026-12-25T12:00", "kind": "story", "id": "christmas-day-2026" },
   { "at": "2026-12-25T18:00", "kind": "story", "id": "pink-set" },
   { "at": "2026-12-26T12:00", "kind": "story", "id": "new-era-hat" },
   { "at": "2026-12-26T17:00", "kind": "post", "id": "gift-guide" },
